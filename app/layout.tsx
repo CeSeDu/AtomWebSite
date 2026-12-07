@@ -5,6 +5,8 @@ import Navbar from "@/components/Navbar"; // Burası önemli
 
 const inter = Inter({ subsets: ["latin"] });
 
+
+
 export const metadata: Metadata = {
   title: "ATOM Eğitim Platformu",
   description: "Geleceğin Becerilerini Bugün Öğrenin",
